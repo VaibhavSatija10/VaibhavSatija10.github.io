@@ -130,10 +130,17 @@
         <div class="section__head reveal">
           <span class="section__index">02</span>
           <h2 class="section__title">Experience</h2>
+          <div class="trail" aria-hidden="true">
+            <div class="trail__bars"><i><b></b></i><i><b></b></i><i><b></b></i></div>
+            <p><span class="trail__n">01</span> / 03 · <span class="trail__name">Zavi</span></p>
+            <p class="trail__span">Jul 2026 – Present</p>
+          </div>
         </div>
 
+        <div class="timeline-wrap">
+        <div class="rail" aria-hidden="true"><span class="rail__ink"></span></div>
         <ol class="timeline">
-          <li class="role reveal">
+          <li class="role reveal" data-leg="Zavi">
             <div class="role__meta">
               <span class="role__date">Jul 2026 – Present</span>
               <span class="role__loc">USA · Remote</span>
@@ -150,7 +157,7 @@
             </div>
           </li>
 
-          <li class="role reveal">
+          <li class="role reveal" data-leg="Mira">
             <div class="role__meta">
               <span class="role__date">May 2024 – Jun 2026</span>
               <span class="role__loc">Singapore · Remote</span>
@@ -167,7 +174,7 @@
             </div>
           </li>
 
-          <li class="role reveal">
+          <li class="role reveal" data-leg="MITACS">
             <div class="role__meta">
               <span class="role__date">May 2023 – Jul 2023</span>
               <span class="role__loc">Moncton, Canada</span>
@@ -183,6 +190,8 @@
             </div>
           </li>
         </ol>
+        <span class="rider" aria-hidden="true"></span>
+        </div>
       </div>
     </section>
 
@@ -355,9 +364,9 @@
 
   <!-- ============ FOOTER ============ -->
   <footer class="footer">
+    <div class="wrap wordmark-wrap" aria-hidden="true"><span class="wordmark" id="wordmark">Vaibhav Satija</span></div>
     <div class="wrap footer__inner">
-      <span class="footer__mark">Vaibhav Satija</span>
-      <span class="footer__copy">© <span id="year">2026</span> · Delhi, India</span>
+      <span class="footer__copy">© <span id="year">2026</span> · Delhi, India <span id="clock"></span></span>
       <a href="#top" class="footer__top">
         Back to top
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
@@ -365,6 +374,7 @@
     </div>
   </footer>
 
+  <script src="vendor/lenis.min.js"></script>
   <script src="script.js"></script>
 </body>
 </html>
